@@ -1,0 +1,105 @@
+.bandera {
+  width: 90%;              /* Se adapta al ancho de la pantalla */
+  max-width: 600px;        /* Tamaño máximo */
+  aspect-ratio: 5 / 3;     /* Proporción de la bandera */
+  border: 1px solid #000;
+  margin: 20px auto;
+}
+
+.franja {
+  height: 33.33%;          /* Cada franja ocupa un tercio */
+  width: 100%;
+}
+
+.azul {
+  background-color: #0073cf; /* Azul oficial */
+}
+
+.blanca {
+  background-color: white;
+  position: relative;
+}
+
+/* Estilo de las estrellas */
+.estrella {
+  color: #0073cf;
+  font-size: 2.5vw;        /* Escala con el ancho de la pantalla */
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+/* Posiciones de las estrellas formando la cruz */
+.estrella1 { top: 50%; left: 50%; }   /* Centro */
+.estrella2 { top: 35%; left: 35%; }   /* Arriba izquierda */
+.estrella3 { top: 35%; left: 65%; }   /* Arriba derecha */
+.estrella4 { top: 65%; left: 40%; }   /* Abajo izquierda */
+.estrella5 { top: 65%; left: 60%; }   /* Abajo derecha */
+
+
+.bandera {
+  width: 200px;
+  height: 120px;
+  border: 1px solid #000;
+}
+
+/* Francia: azul, blanco, rojo vertical */
+.francia {
+  background: linear-gradient(to right, #0055A4 33.3%, #fff 33.3% 66.6%, #EF4135 66.6%);
+}
+
+/* Alemania: negro, rojo, amarillo horizontal */
+.alemania {
+  background: linear-gradient(to bottom, #000 33.3%, #DD0000 33.3% 66.6%, #FFCE00 66.6%);
+}
+
+/* Italia: verde, blanco, rojo vertical */
+.italia {
+  background: linear-gradient(to right, #009246 33.3%, #fff 33.3% 66.6%, #CE2B37 66.6%);
+}
+
+/* Países Bajos: rojo, blanco, azul horizontal */
+.paises-bajos {
+  background: linear-gradient(to bottom, #AE1C28 33.3%, #fff 33.3% 66.6%, #21468B 66.6%);
+}
+
+/* Rusia: blanco, azul, rojo horizontal */
+.rusia {
+  background: linear-gradient(to bottom, #fff 33.3%, #0039A6 33.3% 66.6%, #D52B1E 66.6%);
+}
+
+/* Bélgica: negro, amarillo, rojo vertical */
+.belgica {
+  background: linear-gradient(to right, #000 33.3%, #FFD90C 33.3% 66.6%, #EF4135 66.6%);
+}
+
+/* Austria: rojo, blanco, rojo horizontal */
+.austria {
+  background: linear-gradient(to bottom, #ED2939 33.3%, #fff 33.3% 66.6%, #ED2939 66.6%);
+}
+
+/* Japón: círculo rojo sobre blanco */
+.japon {
+  background: #fff;
+  position: relative;
+}
+.japon::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 50px;
+  height: 50px;
+  background: #BC002D;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Ucrania: azul y amarillo horizontal */
+.ucrania {
+  background: linear-gradient(to bottom, #0057B7 50%, #FFD700 50%);
+}
+
+/* Polonia: blanco y rojo horizontal */
+.polonia {
+  background: linear-gradient(to bottom, #fff 50%, #DC143C 50%);
+}
