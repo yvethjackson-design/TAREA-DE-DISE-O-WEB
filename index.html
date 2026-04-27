@@ -1,125 +1,129 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Banderas</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            padding: 20px;
-        }
-
-        .bandera {
-            width: 200px;
-            height: 120px;
-            border: 1px solid #000;
-            margin-bottom: 20px;
-        }
-
-        /* Francia */
-        .francia {
-            background: linear-gradient(to right,
-                #0055A4 33.3%,
-                #FFFFFF 33.3% 66.6%,
-                #EF4135 66.6%);
-        }
-
-        /* Alemania */
-        .alemania {
-            background: linear-gradient(to bottom,
-                #000000 33.3%,
-                #DD0000 33.3% 66.6%,
-                #FFCE00 66.6%);
-        }
-
-        /* Italia */
-        .italia {
-            background: linear-gradient(to right,
-                #009246 33.3%,
-                #FFFFFF 33.3% 66.6%,
-                #CE2B37 66.6%);
-        }
-
-        /* Países Bajos */
-        .paises-bajos {
-            background: linear-gradient(to bottom,
-                #AE1C28 33.3%,
-                #FFFFFF 33.3% 66.6%,
-                #21468B 66.6%);
-        }
-
-        /* Rusia */
-        .rusia {
-            background: linear-gradient(to bottom,
-                #FFFFFF 33.3%,
-                #0039A6 33.3% 66.6%,
-                #D52B1E 66.6%);
-        }
-
-        /* Bélgica */
-        .belgica {
-            background: linear-gradient(to right,
-                #000000 33.3%,
-                #FFD90C 33.3% 66.6%,
-                #EF4135 66.6%);
-        }
-
-        /* Austria */
-        .austria {
-            background: linear-gradient(to bottom,
-                #ED2939 33.3%,
-                #FFFFFF 33.3% 66.6%,
-                #ED2939 66.6%);
-        }
-
-        /* Japón */
-        .japon {
-            background: white;
-            position: relative;
-        }
-        .japon::before {
-            content: "";
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: 50px;
-            height: 50px;
-            background: #BC002D;
-            border-radius: 50%;
-            transform: translate(-50%, -50%);
-        }
-
-        /* Ucrania */
-        .ucrania {
-            background: linear-gradient(to bottom,
-                #0057B7 50%,
-                #FFD700 50%);
-        }
-
-        /* Polonia */
-        .polonia {
-            background: linear-gradient(to bottom,
-                #FFFFFF 50%,
-                #DC143C 50%);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Banderas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <h1>Banderas</h1>
+  <h3>Bandera 1 - Honduras</h3>
+  <div class="bandera">
+    <div class="franja azul"></div>
+    <div class="franja blanco">
+      <svg width="160" height="80" viewBox="0 0 160 80">
+        <defs>
+          <polygon id="estrella" points="10,1 12,7 18,7 13,11 15,17 10,13 5,17 7,11 2,7 8,7" fill="#0073cf"/>
+        </defs>
+        <use href="#estrella" x="20" y="10"/>
+        <use href="#estrella" x="80" y="10"/>
+        <use href="#estrella" x="50" y="30"/>
+        <use href="#estrella" x="20" y="50"/>
+        <use href="#estrella" x="80" y="50"/>
+      </svg>
+    </div>
+    <div class="franja azul"></div>
+  </div>
+  <br>
 
-    <div class="bandera francia"></div>
-    <div class="bandera alemania"></div>
-    <div class="bandera italia"></div>
-    <div class="bandera paises-bajos"></div>
-    <div class="bandera rusia"></div>
-    <div class="bandera belgica"></div>
-    <div class="bandera austria"></div>
-    <div class="bandera japon"></div>
-    <div class="bandera ucrania"></div>
-    <div class="bandera polonia"></div>
+  <h3>Bandera 2 - Bolivia</h3>
+  <div class="bandera2">
+    <div class="franja-roja"></div>
+    <div class="franja-amarilla">
+      <img src="bo.png" alt="Escudo">
+    </div> 
+    <div class="franja-verde"></div> 
+  </div>
+  <br>
+
+
+  
+  <h3>Bandera 3 - Argentina</h3>
+  <div class="bandera3">
+    <div class="franja-azul"></div>
+    <div class="franja-blanca">
+      <img src="-Argentina...jpg" alt="sol">
+    </div>
+    <div class="franja-azul"></div>
+  </div>
+  <br>
+
+  <h3>Bandera 4 - México</h3>
+  <div class="bandera4">
+    <div class="franja-verde2"></div>
+    <div class="franja-blanco2">
+      <img src="-mexico..png" alt="escudo">
+    </div>
+    <div class="franja-roja2"></div>
+  </div>
+  <br>
+
+  <h3>Bandera 5 - Chile</h3>
+  <div class="bandera5">
+    <div class="franja-mitad">
+      <div class="cuadro-azul">
+        <span class="estrella-blanca">★</span>
+      </div>
+      <div class="cuadro-blanco"></div>
+    </div>
+    <div class="franja-roja-chile"></div>
+  </div>
+  <br>
+
+  <h3>Bandera 6 - Panamá</h3>
+  <div class="bandera6">
+    <div class="cuarto-blanco"><span class="estrella-azul">★</span></div>
+    <div class="cuarto-rojo"></div>
+    <div class="cuarto-azul"></div>
+    <div class="cuarto-blanco"><span class="estrella-roja">★</span></div>
+  </div>
+  <br>
+
+  <h3>Bandera 7 - Canadá</h3>
+  <div class="bandera7">
+    <div class="franja-roja-canada"></div>
+    <div class="franja-blanca-canada">
+      <img src="-canada...jpg" alt="hoja de maple">
+    </div>
+    <div class="franja-roja-canada"></div>
+  </div>
+  <br>
+
+  <h3>Bandera 8 - España</h3>
+  <div class="bandera8">
+    <div class="franja-roja-espana"></div>
+    <div class="franja-amarilla-espana">
+      <img src="-..e.jpg" alt="escudo">
+    </div>
+    <div class="franja-roja-espana"></div>
+  </div>
+  <br>
+
+  <h3>Bandera 9 - Uruguay</h3>
+  <div class="bandera9">
+    <div class="sol-uruguay">
+      <img src="R.jpg" alt="sol">
+    </div>
+    <div class="franja-uruguay-blanca"></div>
+    <div class="franja-uruguay-azul"></div>
+    <div class="franja-uruguay-blanca"></div>
+    <div class="franja-uruguay-azul"></div>
+    <div class="franja-uruguay-blanca"></div>
+    <div class="franja-uruguay-azul"></div>
+    <div class="franja-uruguay-blanca"></div>
+    <div class="franja-uruguay-azul"></div>
+    <div class="franja-uruguay-blanca"></div>
+  </div>
+  <br>
+
+  <h3>Bandera 10 - Guatemala</h3>
+  <div class="bandera10">
+    <div class="franja-celeste"></div>
+    <div class="franja-blanca-guate">
+      <img src="g..jpg" alt="escudo">
+    </div>
+    <div class="franja-celeste"></div>
+  </div>
 
 </body>
 </html>

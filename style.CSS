@@ -1,0 +1,344 @@
+body {
+  margin: 40px; 
+  background-color: white; 
+  font-family: Arial, sans-serif;
+}
+
+h3 {
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
+
+/* BASE PARA TODAS LAS BANDERAS */
+.bandera {
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column; 
+}
+
+.franja {
+  height: 60px;
+  width: 100%;
+}
+
+.blanco {
+  background-color: white;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  position: relative;
+}
+
+svg {
+  width: 120px; 
+  height: 60px;
+}
+
+/* BANDERA 1 - HONDURAS */
+.azul {
+  background-color: #0073cf;
+}
+
+/* BANDERA 2 - BOLIVIA */
+.bandera2{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column; 
+}
+
+.franja-roja{
+  background-color: red;
+  width: 300px;
+  height: 60px;
+}
+
+.franja-amarilla{
+  background-color: yellow; 
+  width: 300px;
+  height: 60px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+}
+
+.franja-verde{
+  background-color: green;
+  width: 300px;
+  height: 60px;
+}
+
+.franja-amarilla img {
+  height: 50px;
+  width: auto;
+}
+
+/* BANDERA 3 - ARGENTINA */
+.bandera3{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column; 
+}
+
+.franja-azul{
+  background-color: rgb(0, 136, 255);
+  width: 300px;
+  height: 60px;
+}
+
+.franja-blanca{
+  background-color: white; 
+  width: 300px;
+  height: 60px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+}
+
+.franja-blanca img {
+  height: 50px;
+  width: auto;
+  margin-bottom: 3px;
+}
+
+/* BANDERA 4 - MÉXICO */
+.bandera4{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: row; 
+}
+
+.franja-verde2{
+  background-color: green;
+  width: 100px;
+  height: 180px;
+}
+
+.franja-blanco2{
+  background-color: white; 
+  width: 100px;
+  height: 180px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+}
+
+.franja-roja2{
+  background-color: red;
+  width: 100px;
+  height: 180px;
+}
+
+.franja-blanco2 img {
+  height: 50px;
+  width: auto;
+  margin-bottom: 3px;
+}
+
+/* BANDERA 5 - CHILE */
+.bandera5{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column; 
+}
+
+.franja-mitad{
+  width: 300px;
+  height: 90px;
+  display: flex;
+  flex-direction: row;
+}
+
+.cuadro-azul{
+  background-color: #0039A6;
+  width: 150px;
+  height: 90px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.cuadro-blanco{
+  background-color: white;
+  width: 150px;
+  height: 90px;
+}
+
+.estrella-blanca{
+  color: white;
+  font-size: 40px;
+}
+
+.franja-roja-chile{
+  background-color: red;
+  width: 300px;
+  height: 90px;
+}
+
+/* BANDERA 6 - PANAMÁ */
+.bandera6{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.cuarto-blanco{
+  background-color: white;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.cuarto-rojo{
+  background-color: #D21034;
+}
+
+.cuarto-azul{
+  background-color: #005293;
+}
+
+.estrella-azul{
+  color: #005293;
+  font-size: 40px;
+}
+
+.estrella-roja{
+  color: #D21034;
+  font-size: 40px;
+}
+
+/* BANDERA 7 - CANADÁ */
+.bandera7{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: row; 
+}
+
+.franja-roja-canada{
+  background-color: red;
+  width: 75px;
+  height: 180px;
+}
+
+.franja-blanca-canada{
+  background-color: white; 
+  width: 150px;
+  height: 180px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+}
+
+.franja-blanca-canada img {
+  height: 80px;
+  width: auto;
+}
+
+/* BANDERA 8 - ESPAÑA */
+.bandera8{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column; 
+}
+
+.franja-roja-espana{
+  background-color: red;
+  width: 300px;
+  height: 45px;
+}
+
+.franja-amarilla-espana{
+  background-color: yellow; 
+  width: 300px;
+  height: 90px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+}
+
+.franja-amarilla-espana img {
+  height: 70px;
+  width: auto;
+}
+
+/* BANDERA 9 - URUGUAY */
+.bandera9{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.sol-uruguay{
+  position: absolute;
+  width: 120px;
+  height: 90px;
+  background-color: white;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.sol-uruguay img {
+  height: 70px;
+  width: auto;
+}
+
+.franja-uruguay-blanca{
+  background-color: white;
+  width: 300px;
+  height: 20px;
+}
+
+.franja-uruguay-azul{
+  background-color: #0038A8;
+  width: 300px;
+  height: 20px;
+}
+
+/* BANDERA 10 - GUATEMALA */
+.bandera10{
+  width: 300px;
+  height: 180px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: row; 
+}
+
+.franja-celeste{
+  background-color: #4997D0;
+  width: 100px;
+  height: 180px;
+}
+
+.franja-blanca-guate{
+  background-color: white; 
+  width: 100px;
+  height: 180px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+}
+
+.franja-blanca-guate img {
+  height: 50px;
+  width: auto;
+}
